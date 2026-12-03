@@ -1,0 +1,23 @@
+# Build output
+target/
+out/
+
+# Reports
+allure-results/
+allure-report/
+test-output/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
